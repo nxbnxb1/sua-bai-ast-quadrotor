@@ -1,0 +1,9 @@
+.DS_Store
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+# PDF tài liệu tham khảo có bản quyền, chỉ để trên máy
+refs/pdf/
